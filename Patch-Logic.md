@@ -45,12 +45,15 @@ Whenever possible, content available in multiple architectures will be split int
 
 These Fixlets will be semi-restricted in the following fashion:
 
+#### x86
+
 x86 Deploy - Will deploy only on x86
 
 x86 Update - Will update the x86 version on x86 and x64
 
 x86 Uninstall - Will uninstall the x86 version from x86 and x64
 
+#### x64
 
 x64 Deploy - Will deploy only on x64
 
