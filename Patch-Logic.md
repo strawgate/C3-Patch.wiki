@@ -50,5 +50,5 @@ x86 Update - Will update the x86 version on x86 and x64
 x86 Uninstall - Will uninstall the x86 version from x86 and x64
 
 x64 Deploy - Will deploy only on x64
-x64 Update - Will update the x64 version on x64
+x64 Update - Will update the x64 version on x64. Will update the x86 versions on x64 to the x64 version whenever possible.
 x64 Uninstall - Will uninstall the x64 version from x64
